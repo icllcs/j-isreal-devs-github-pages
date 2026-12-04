@@ -1,0 +1,13 @@
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="{{ site.brand_url | default: '/' }}">
+      <img src="{{ site.logo }}" alt="Isreal Consulting logo">
+      <span>Isreal Consulting<small>Developers</small></span>
+    </a>
+    <nav aria-label="Primary">
+      {% for item in site.nav %}
+      <a href="{{ item.url }}"{% if item.external %} target="_blank"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

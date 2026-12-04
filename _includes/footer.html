@@ -1,0 +1,15 @@
+<footer>
+  <div class="wrap cols">
+    <a class="brand" href="https://www.icllc.cc/" target="_blank">
+      <img src="{{ site.logo }}" alt="" width="32" height="32">
+      <span>Isreal Consulting</span>
+    </a>
+    <div class="links">
+      {% for item in site.footer_links %}
+      <a href="{{ item.url }}"{% if item.external %} target="_blank"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </div>
+    <div>© <span id="year">{{ 'now' | date: '%Y' }}</span> Isreal Consulting, LLC.  All rights reserved.</div>
+  </div>
+</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
